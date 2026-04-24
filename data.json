@@ -1,0 +1,213 @@
+{
+  "restaurant": {
+    "name": "PANINI BABA",
+    "slogan_fr": "Tasty Grill",
+    "slogan_ar": "على الفحم",
+    "phone": "+212646853525",
+    "phone_display": "06 46 85 35 25",
+    "address_fr": "BD 6 Novembre, à côté de Hammam El Fane, Sbata, Casablanca",
+    "address_ar": "شارع 6 نونبر قرب حمام الفن، سباطة، الدار البيضاء",
+    "hours_fr": "Ouvert 7j/7 — 12H à 02H",
+    "hours_ar": "مفتوح كل يوم — 12H إلى 02H",
+    "instagram": "panini__baba",
+    "tiktok": "panini.baba",
+    "maps": "https://maps.app.goo.gl/ckamLrz8q"
+  },
+  "categories": [
+    {
+      "id": "panini",
+      "icon": "🥖",
+      "name_fr": "Panini",
+      "name_ar": "بانيني على الفحم",
+      "type": "simple",
+      "items": [
+        {"id": "p1", "name_fr": "Panini mixte", "name_ar": "بانيني مكسط", "price": 18},
+        {"id": "p2", "name_fr": "Panini poulet", "name_ar": "بانيني دجاج", "price": 20},
+        {"id": "p3", "name_fr": "Panini saucisse", "name_ar": "بانيني سوسيس", "price": 17},
+        {"id": "p4", "name_fr": "Panini kefta", "name_ar": "بانيني كفتة", "price": 17},
+        {"id": "p5", "name_fr": "Panini spécial", "name_ar": "بانيني سبيسيال", "price": 25},
+        {"id": "p6", "name_fr": "Panini hot dog", "name_ar": "بانيني هوت دوق", "price": 13},
+        {"id": "p7", "name_fr": "Panini thon", "name_ar": "بانيني تونة", "price": 12},
+        {"id": "p8", "name_fr": "Panini luncheon", "name_ar": "بانيني لانشون", "price": 10},
+        {"id": "p9", "name_fr": "Panini Baba", "name_ar": "بانيني بابا", "price": 42},
+        {"id": "p10", "name_fr": "Panini double", "name_ar": "بانيني دوبل", "price": 36},
+        {"id": "p11", "name_fr": "Panini cordon bleu", "name_ar": "بانيني كوردون بلو", "price": 26},
+        {"id": "p12", "name_fr": "Panini nuggets", "name_ar": "بانيني نوقيتس", "price": 25}
+      ]
+    },
+    {
+      "id": "tacos",
+      "icon": "🌮",
+      "name_fr": "Tacos",
+      "name_ar": "تاكوس على الفحم",
+      "type": "sizes",
+      "sizes": ["N", "XL", "XXL"],
+      "items": [
+        {"id": "t1", "name_fr": "Tacos mixte", "name_ar": "تاكوس مكسط", "prices": [33, 50, 65]},
+        {"id": "t2", "name_fr": "Tacos shawarma", "name_ar": "تاكوس شاورما", "prices": [35, 45, 55]},
+        {"id": "t3", "name_fr": "Tacos kefta", "name_ar": "تاكوس كفتة", "prices": [27, 40, 55]},
+        {"id": "t4", "name_fr": "Tacos poulet", "name_ar": "تاكوس دجاج", "prices": [30, 45, 60]},
+        {"id": "t5", "name_fr": "Tacos saucisse", "name_ar": "تاكوس سوسيس", "prices": [27, 40, 60]},
+        {"id": "t6", "name_fr": "Tacos spécial", "name_ar": "تاكوس سبيسيال", "prices": [37, 50, 65]},
+        {"id": "t7", "name_fr": "Tacos nuggets", "name_ar": "تاكوس نوقيتس", "prices": [30, 45, 60]},
+        {"id": "t8", "name_fr": "Tacos cordon bleu", "name_ar": "تاكوس كوردون بلو", "prices": [30, 45, 60]},
+        {"id": "t9", "name_fr": "Tacos chicken", "name_ar": "تاكوس تشيكن", "prices": [35, 45, 60]},
+        {"id": "t10", "name_fr": "Tacos Baba", "name_ar": "تاكوس بابا", "prices": [42, 60, 70]},
+        {"id": "t11", "name_fr": "Trio tasty", "name_ar": "تريو تيستي", "prices": [30, 30, 30]}
+      ]
+    },
+    {
+      "id": "pizza",
+      "icon": "🍕",
+      "name_fr": "Pizza",
+      "name_ar": "بيتزا",
+      "type": "sizes",
+      "sizes": ["P", "G"],
+      "items": [
+        {"id": "pz1", "name_fr": "Pizza viande hachée", "name_ar": "بيتزا لحم مفروم", "prices": [28, 40]},
+        {"id": "pz2", "name_fr": "Pizza poulet", "name_ar": "بيتزا دجاج", "prices": [30, 45]},
+        {"id": "pz3", "name_fr": "Pizza mixte", "name_ar": "بيتزا مكسطة", "prices": [35, 50]},
+        {"id": "pz4", "name_fr": "Pizza quatre saisons", "name_ar": "بيتزا أربع فصول", "prices": [40, 55]},
+        {"id": "pz5", "name_fr": "Pizza hot dog", "name_ar": "بيتزا هوت دوق", "prices": [25, 35]},
+        {"id": "pz6", "name_fr": "Pizza royale", "name_ar": "بيتزا رويال", "prices": [40, 55]},
+        {"id": "pz7", "name_fr": "Pizza thon", "name_ar": "بيتزا تونة", "prices": [25, 45]},
+        {"id": "pz8", "name_fr": "Pizza fruits de mer", "name_ar": "بيتزا فواكه البحر", "prices": [40, 55]},
+        {"id": "pz9", "name_fr": "Pizza margherita", "name_ar": "بيتزا مارغريتا", "prices": [20, 35]},
+        {"id": "pz10", "name_fr": "Pizza Baba", "name_ar": "بيتزا بابا", "prices": [50, 65]},
+        {"id": "pz11", "name_fr": "Pizza dinde fumée", "name_ar": "بيتزا ديك رومي مدخن", "prices": [25, 35]},
+        {"id": "pz12", "name_fr": "Pizza quatre fromage", "name_ar": "بيتزا أربع جبن", "prices": [35, 45]},
+        {"id": "pz13", "name_fr": "Pizza pepperoni", "name_ar": "بيتزا بيبيروني", "prices": [30, 40]}
+      ]
+    },
+    {
+      "id": "pasticcio",
+      "icon": "🫓",
+      "name_fr": "Pasticcio",
+      "name_ar": "باستيتشيو",
+      "type": "simple",
+      "items": [
+        {"id": "pa1", "name_fr": "Pasticcio mixte", "name_ar": "باستيتشيو مكسط", "price": 30},
+        {"id": "pa2", "name_fr": "Pasticcio poulet", "name_ar": "باستيتشيو دجاج", "price": 30},
+        {"id": "pa3", "name_fr": "Pasticcio viande hachée", "name_ar": "باستيتشيو لحم مفروم", "price": 28},
+        {"id": "pa4", "name_fr": "Pasticcio fruit de mer", "name_ar": "باستيتشيو فواكه البحر", "price": 35},
+        {"id": "pa5", "name_fr": "Pasticcio dinde fumée", "name_ar": "باستيتشيو ديك رومي مدخن", "price": 28},
+        {"id": "pa6", "name_fr": "Pasticcio nuggets", "name_ar": "باستيتشيو نوقيتس", "price": 30},
+        {"id": "pa7", "name_fr": "Pasticcio cordon bleu", "name_ar": "باستيتشيو كوردون بلو", "price": 30},
+        {"id": "pa8", "name_fr": "Pasticcio royale", "name_ar": "باستيتشيو رويال", "price": 40}
+      ]
+    },
+    {
+      "id": "plats",
+      "icon": "🍗",
+      "name_fr": "Les Plats",
+      "name_ar": "الأطباق",
+      "type": "simple",
+      "note_fr": "Garniture: Pâtes, Frites ou Légumes Sautés",
+      "note_ar": "مع: باستا أو فريت أو خضر مقلية",
+      "items": [
+        {"id": "pl1", "name_fr": "Plat chicken crispy", "name_ar": "تشيكن كريسبي", "price": 45},
+        {"id": "pl2", "name_fr": "Plat brochette de poulet", "name_ar": "برشيت دجاج", "price": 45},
+        {"id": "pl3", "name_fr": "Plat brochette de saucisse", "name_ar": "برشيت سوسيس", "price": 45},
+        {"id": "pl4", "name_fr": "Plat brochette viande hachée", "name_ar": "برشيت لحم مفروم", "price": 45},
+        {"id": "pl5", "name_fr": "Plat émincé de poulet", "name_ar": "إيمنسي دجاج", "price": 45},
+        {"id": "pl6", "name_fr": "Plat shawarma", "name_ar": "شاورما", "price": 50},
+        {"id": "pl7", "name_fr": "Plat mixte", "name_ar": "طبق مكسط", "price": 50}
+      ]
+    },
+    {
+      "id": "burger",
+      "icon": "🍔",
+      "name_fr": "Burger",
+      "name_ar": "برغر",
+      "type": "simple",
+      "items": [
+        {"id": "b1", "name_fr": "Cheese Burger", "name_ar": "تشيز برغر", "price": 25},
+        {"id": "b2", "name_fr": "Chicken Burger", "name_ar": "تشيكن برغر", "price": 25},
+        {"id": "b3", "name_fr": "Double Chicken Burger", "name_ar": "دوبل تشيكن برغر", "price": 35},
+        {"id": "b4", "name_fr": "Double Cheese Burger", "name_ar": "دوبل تشيز برغر", "price": 35},
+        {"id": "b5", "name_fr": "Mixte Burger", "name_ar": "برغر مكسط", "price": 40}
+      ]
+    },
+    {
+      "id": "shawarma",
+      "icon": "🌯",
+      "name_fr": "Shawarma",
+      "name_ar": "شاورما",
+      "type": "shawarma",
+      "items": [
+        {"id": "sh1", "name_fr": "Shawarma normal", "name_ar": "شاورما عادية", "price": 28, "price_frite": 35},
+        {"id": "sh2", "name_fr": "Shawarma double", "name_ar": "شاورما دوبل", "price": 48, "price_frite": 55}
+      ]
+    },
+    {
+      "id": "pates",
+      "icon": "🍝",
+      "name_fr": "Pâtes",
+      "name_ar": "باستا",
+      "type": "simple",
+      "note_fr": "Penne",
+      "note_ar": "بيني",
+      "items": [
+        {"id": "pt1", "name_fr": "Carbonara Blanche", "name_ar": "كاربونارا بيضاء", "price": 30},
+        {"id": "pt2", "name_fr": "Carbonara Champignon", "name_ar": "كاربونارا بالفطر", "price": 32},
+        {"id": "pt3", "name_fr": "Poulet Blanche", "name_ar": "دجاج بيضاء", "price": 35},
+        {"id": "pt4", "name_fr": "Poulet Champignon", "name_ar": "دجاج بالفطر", "price": 37},
+        {"id": "pt5", "name_fr": "Viande hachée Sauce Tomates", "name_ar": "لحم مفروم بصلصة الطماطم", "price": 30},
+        {"id": "pt6", "name_fr": "4 Fromage Blanche", "name_ar": "أربع جبن بيضاء", "price": 30},
+        {"id": "pt7", "name_fr": "Fruits de mer Blanche", "name_ar": "فواكه البحر بيضاء", "price": 45}
+      ]
+    },
+    {
+      "id": "jus",
+      "icon": "🥤",
+      "name_fr": "Les Jus",
+      "name_ar": "العصائر",
+      "type": "simple",
+      "items": [
+        {"id": "j1", "name_fr": "Citron", "name_ar": "ليمون", "price": 12},
+        {"id": "j2", "name_fr": "Banane", "name_ar": "موز", "price": 12},
+        {"id": "j3", "name_fr": "Orange", "name_ar": "برتقال", "price": 15},
+        {"id": "j4", "name_fr": "Fraise", "name_ar": "فراولة", "price": 18},
+        {"id": "j5", "name_fr": "Ananas", "name_ar": "أناناس", "price": 18},
+        {"id": "j6", "name_fr": "Pêche", "name_ar": "خوخ", "price": 18},
+        {"id": "j7", "name_fr": "Mangue", "name_ar": "مانغو", "price": 18},
+        {"id": "j8", "name_fr": "Avocat", "name_ar": "أفوكا", "price": 18},
+        {"id": "j9", "name_fr": "Cocktail", "name_ar": "كوكتيل", "price": 20},
+        {"id": "j10", "name_fr": "Fruit Sec", "name_ar": "فواكه جافة", "price": 25},
+        {"id": "j11", "name_fr": "Za3za3", "name_ar": "زعزع", "price": 30}
+      ]
+    },
+    {
+      "id": "desserts",
+      "icon": "🍮",
+      "name_fr": "Desserts",
+      "name_ar": "حلويات",
+      "type": "simple",
+      "items": [
+        {"id": "d1", "name_fr": "Crème caramel", "name_ar": "كريم كراميل", "price": 10},
+        {"id": "d2", "name_fr": "Panna cotta", "name_ar": "بانا كوتا", "price": 10},
+        {"id": "d3", "name_fr": "Flan", "name_ar": "فلان", "price": 10},
+        {"id": "d4", "name_fr": "Salade fruits", "name_ar": "سلطة فواكه", "price": 20},
+        {"id": "d5", "name_fr": "Tiramisu", "name_ar": "تيراميسو", "price": 20},
+        {"id": "d6", "name_fr": "Oreo", "name_ar": "أوريو", "price": 20},
+        {"id": "d7", "name_fr": "Lotus", "name_ar": "لوتوس", "price": 25}
+      ]
+    },
+    {
+      "id": "supplements",
+      "icon": "➕",
+      "name_fr": "Suppléments",
+      "name_ar": "إضافات",
+      "type": "simple",
+      "items": [
+        {"id": "s1", "name_fr": "Fromage", "name_ar": "جبن", "price": 3},
+        {"id": "s2", "name_fr": "Sauce algérienne", "name_ar": "صلصة جزائرية", "price": 3},
+        {"id": "s3", "name_fr": "Sauce Biggy", "name_ar": "صلصة بيقي", "price": 3},
+        {"id": "s4", "name_fr": "Frite", "name_ar": "فريت", "price": 5},
+        {"id": "s5", "name_fr": "Canette 33cl", "name_ar": "علبة 33 سل", "price": 5},
+        {"id": "s6", "name_fr": "Eau minérale", "name_ar": "ماء معدني", "price": 5},
+        {"id": "s7", "name_fr": "Boisson 1L", "name_ar": "مشروب 1 ليتر", "price": 10}
+      ]
+    }
+  ]
+}
